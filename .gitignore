@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+dist/
+*.app/
+*.dmg
+*.zip
+*.apkg
+*.colpkg
+*.anki2*
+*.recall
+*.sqlite*
+Library.json
+*.p12
+*.p8
+.env*

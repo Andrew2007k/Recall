@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>CFBundleName</key><string>Recall</string>
+<key>CFBundleDisplayName</key><string>Recall</string>
+<key>CFBundleExecutable</key><string>Recall</string>
+<key>CFBundleIdentifier</key><string>local.recallcards.mac</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleShortVersionString</key><string>1.1.2</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Recall.icns</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>CFBundleDocumentTypes</key>
+<array>
+<dict>
+<key>CFBundleTypeName</key><string>Flashcard package</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>net.ankiweb.anki.apkg</string><string>net.ankiweb.anki.colpkg</string><string>local.recallcards.backup</string></array>
+</dict>
+</array>
+<key>UTImportedTypeDeclarations</key>
+<array>
+<dict><key>UTTypeIdentifier</key><string>net.ankiweb.anki.apkg</string><key>UTTypeConformsTo</key><array><string>public.zip-archive</string></array>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>apkg</string></array></dict></dict>
+<dict><key>UTTypeIdentifier</key><string>net.ankiweb.anki.colpkg</string><key>UTTypeConformsTo</key><array><string>public.zip-archive</string></array>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>colpkg</string></array></dict></dict>
+</array>
+<key>UTExportedTypeDeclarations</key><array>
+<dict><key>UTTypeIdentifier</key><string>local.recallcards.backup</string><key>UTTypeConformsTo</key><array><string>public.zip-archive</string></array>
+<key>UTTypeTagSpecification</key><dict><key>public.filename-extension</key><array><string>recall</string></array></dict></dict>
+</array>
+</dict></plist>
